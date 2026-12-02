@@ -66,7 +66,7 @@ pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%D7%90%D7%95%D7%A
 ב-2019 פרסם מספר שירים ונבחר לאחד מהמועמדים לייצג את ישראל בטקס פרסי המוזיקה של MTV אירופה.[15]`,
 pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Eden_hason.jpg/250px-Eden_hason.jpg"}
   ];
-
+const container = document.getElementById("scards");x
   function createCard(singer){
   const article = document.createElement ("article");
   article.className="gbox";
