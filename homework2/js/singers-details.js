@@ -86,3 +86,16 @@ pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Eden_hason.jpg/25
   article.append(h2, info, p, img);
   return article;
   }
+
+  function showSingers(singers) {
+    const grid = document.getElementById("scards");
+    grid.innerHTML = "";
+
+    list.foreach(function(singer) {
+      grid.appendChild(createCard(singer));
+    }); 
+
+    document.getElementById("buttons").textContent = "title" + singers.length +" )";
+
+    showSingers(singers, "כל הזמרים" );
+    
