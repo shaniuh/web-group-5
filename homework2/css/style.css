@@ -2,69 +2,87 @@
     margin: 0px;
 }
 
-section {
-    display: grid;
-    width: 80%;
-    margin:auto;
-}
-.section1 {
-    grid-template-columns: repeat(2, 1fr);
-       
+h1,h4 {
+color: rgb(255, 0, 0);
+text-align: center;
 }
 
-.section2 {
-    grid-template-columns: repeat(3, 1fr);
+button {
+   display:block;
+   margin:auto;
+   margin-bottom: 5px;
 }
-.section3 {
-    grid-template-columns: 2fr 1fr;
+table {margin: auto;}
+td , th {width: 12%;
+            border:solid black 0.5px;}
+
+#p1 {
+    color: rgb(0, 38, 255);
+    text-align: right;
 }
-.section4 {
-    grid-template-columns: repeat(4, 1fr);
+.fcontainer {
+    display:flex;
+    justify-content: space-around;
+    
+
 }
-.section5 {
-    grid-template-columns: repeat(1, 1fr);
+.fbox{
+    width: 20%;
+    margin:2px;
+    border : 1px blue solid;
+    text-align: center;
 }
 
 
-article {
-    height: 80px;
-    border:4px solid white;
+
+.grid
+{ 
+display: grid;
+grid-template-columns: repeat(4, 1fr) ;
+gap:16px
 }
-.blue {
-    background-color: blue;
+
+.gbox {
+    border: 1px red solid;
+    text-align: center;
 }
-.yellow{
-    background-color: yellow;
-}
-.dgreen {
-    background-color: green;
-}
-.wgreen {
-    background-color: greenyellow;
-} 
-.orange {
-    background-color: orange;
-}
-.gray {
-    background-color: gray;
-    height: 30px;
-}
+
+.menu {
+	background-color: #172D50; 
+	padding: 20px;}
+.menu ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;}
+.menu a{
+	color: white;
+	text-decoration: none;}
+
+
+    @media (max-width: 1200px) {
+        .grid {
+                grid-template-columns: repeat(2, 1fr);
+                }
+        
+
+    }
 
 @media (max-width: 900px) {
-.section1 {
-    grid-template-columns: 1fr;
-}
-.section2 {
-    grid-template-columns: 1fr;
-}
-.section3 {
-    display:none;
-}
-.section4 {
-    display:none;
-}
+        .grid {
+                grid-template-columns: 1fr;
+        }
 
+        .fcontainer{
+            flex-direction: column;
+    
+        }
+        .fbox {
+             width: 100%;
+        }
+        img{ 
+             display:none
+        }
+    }
 
-
-
-}
