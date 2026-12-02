@@ -67,15 +67,19 @@ pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%D7%90%D7%95%D7%A
 pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Eden_hason.jpg/250px-Eden_hason.jpg"}
   ];
 
+  function createCard(singer){
   const article = document.createElement ("article");
   artical.className="gbox";
   
   const h2= document.createElement ("h2");
-  h2.textContent= singers.name ;
+  h2.textContent= singers.name;
+  const info = document.createElement ("p");
+  info.textContent = ("singer.gender === female" ? "זמרת" : "זמר");
   const p = document.createElement ("p");
   p.textContent = singers.description;
   const img = document.createElement("img");
   img.src = singer.pic;
   img.alt = singer.name;
   img.width=200;
-   img.height = 200
+  img.height = 200;
+  }
