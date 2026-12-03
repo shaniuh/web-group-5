@@ -3,11 +3,12 @@
 
 
 
+
 <!-- cloude-code-toolbox:mcp-skills-awareness-begin -->
 
 ### MCP & Skills awareness (Claude Code ToolBox)
 
-_Last synced: 2026-12-03T17:50:40.258Z._
+_Last synced: 2026-12-03T19:21:57.413Z._
 
 - **Full report:** `.claude/cloude-code-toolbox-mcp-skills-awareness.md` in this workspace (auto-overwritten on each scan). Use it as ground truth for configured servers and skill folders.
 - **MCP:** For **live tools** in Claude Code, enable the matching server via `/mcp`. Servers are configured in `~/.claude.json` (user) and `.mcp.json` (project).
@@ -16,7 +17,7 @@ _Last synced: 2026-12-03T17:50:40.258Z._
 
 #### Workspace MCP
 
-- `\shaniuh\web-group-5\.mcp.json` _(workspace: web-group-5)_ — _file missing_
+- `c:\Users\user1\Desktop\WEB\hw2\web-group-5\.mcp.json` _(workspace: web-group-5)_ — _file missing_
 
 _No active workspace servers in mcp.json._
 

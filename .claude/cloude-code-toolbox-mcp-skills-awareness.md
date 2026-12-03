@@ -1,6 +1,6 @@
 # Claude Code ToolBox — MCP & Skills awareness
 
-_Generated: 2026-12-03T17:50:39.653Z_
+_Generated: 2026-12-03T19:21:57.315Z_
 
 ## How to use this report
 
@@ -15,7 +15,7 @@ _Generated: 2026-12-03T17:50:39.653Z_
 
 Workspace `mcp.json` _(folder: web-group-5)_
 
-- **\shaniuh\web-group-5\.mcp.json** — _File missing_
+- **c:\Users\user1\Desktop\WEB\hw2\web-group-5\.mcp.json** — _File missing_
 
 _No active workspace servers in mcp.json._
 

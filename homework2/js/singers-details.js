@@ -97,8 +97,61 @@ const container = document.getElementById("scards");
     }); 
     }
 
-    document.getElementById("buttons").textContent = "title" + singers.length +" )";
+   
+const products = [
+  { id: 1, name: "Laptop", price: 900 },
+  { id: 2, name: "Headphones", price: 150 },
+  { id: 3, name: "Smartwatch", price: 230 }
+];
 
-    showSingers(singers, "כל הזמרים" );
-    
+const Fgender = singers.filter(
+  (singer) => singer.gender === "female"
+);
 
+const Mgender = singers.filter(
+  (singer) => singer.gender === "male"
+);
+
+const age = singers.filter(
+  (singer) => new Date().getFullYear() - singer.year < 30
+);
+
+const Fage = singers.filter(
+  (singer) => new Date().getFullYear() - singer.year < 30 && singer.gender === "female"
+);
+
+const Mage = singers.filter(
+  (singer) => new Date().getFullYear() - singer.year < 30 && singer.gender === "male"
+);
+
+
+
+// כפתור 1: כל הזמרים (מציג את המערך המקורי ללא סינון)
+document.getElementById("1").addEventListener("click", () => {
+    showSingers(singers);
+});
+
+// כפתור 2: זמרות
+document.getElementById("2").addEventListener("click", () => {
+    showSingers(Fgender);
+});
+
+// כפתור 3: זמרים
+document.getElementById("3").addEventListener("click", () => {
+    showSingers(Mgender);
+});
+
+// כפתור 4: מתחת לגיל 30
+document.getElementById("4").addEventListener("click", () => {
+    showSingers(age);
+});
+
+// כפתור 5: זמרים מתחת לגיל 30
+document.getElementById("5").addEventListener("click", () => {
+    showSingers(Mage);
+});
+
+// כפתור 6: זמרות מתחת לגיל 28
+document.getElementById("6").addEventListener("click", () => {
+    showSingers(Fage);
+});
