@@ -66,7 +66,7 @@ pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%D7%90%D7%95%D7%A
 ב-2019 פרסם מספר שירים ונבחר לאחד מהמועמדים לייצג את ישראל בטקס פרסי המוזיקה של MTV אירופה.[15]`,
 pic:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Eden_hason.jpg/250px-Eden_hason.jpg"}
   ];
-const container = document.getElementById("scards");x
+const container = document.getElementById("scards");
   function createCard(singer){
   const article = document.createElement ("article");
   article.className="gbox";
@@ -81,7 +81,8 @@ const container = document.getElementById("scards");x
   img.src = singer.pic;
   img.alt = singer.name;
   img.width=200;
-  img.height = 200;
+   img.height = 200;
+
 
   article.append(h2, info, p, img);
   return article;
@@ -91,11 +92,13 @@ const container = document.getElementById("scards");x
     const grid = document.getElementById("scards");
     grid.innerHTML = "";
 
-    list.foreach(function(singer) {
+    singers.forEach (function(singer) {
       grid.appendChild(createCard(singer));
     }); 
+    }
 
     document.getElementById("buttons").textContent = "title" + singers.length +" )";
 
     showSingers(singers, "כל הזמרים" );
     
+
