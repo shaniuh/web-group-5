@@ -1,3 +1,11 @@
+body {
+    direction: rtl;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+
 *{ box-sizing: border-box;
     margin: 0px;
 }
@@ -38,6 +46,7 @@ td , th {width: 12%;
 
 .grid
 { 
+direction: rtl;
 display: grid;
 grid-template-columns: repeat(4, 1fr) ;
 gap:16px
@@ -45,6 +54,8 @@ gap:16px
 
 .gbox {
     border: 1px red solid;
+    border-radius: 10px;
+    padding: 15px;
     text-align: center;
 }
 
