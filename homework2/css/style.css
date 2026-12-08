@@ -1,3 +1,8 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
 body {
     direction: rtl;
     text-align: center;
@@ -5,51 +10,45 @@ body {
     padding: 20px;
 }
 
-
-*{ box-sizing: border-box;
-    margin: 0px;
-}
-
-h1,h4 {
-color: rgb(255, 0, 0);
-text-align: center;
+h1 {
+    color: rgb(255, 0, 0);
+    text-align: center;
+    margin-bottom: 15px;
 }
 
 #buttons {
-   display:block;
-   margin:auto;
-   margin-bottom: 5px;
-}
-table {margin: auto;}
-td , th {width: 12%;
-            border:solid black 0.5px;}
-
-#p1 {
-    color: rgb(0, 38, 255);
-    text-align: right;
-}
-.fcontainer {
-    display:flex;
-    justify-content: space-around;
-    
-
-
-}
-.fbox{
-    width: 20%;
-    margin:2px;
-    border : 1px blue solid;
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
 }
 
+#buttons button {
+    padding: 8px 14px;
+    border: 1px solid red;
+    background-color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
 
+#buttons button.active {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
 
-.grid
-{ 
-direction: rtl;
-display: grid;
-grid-template-columns: repeat(4, 1fr) ;
-gap:16px
+#summary {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.grid {
+    direction: rtl;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
 }
 
 .gbox {
@@ -59,42 +58,32 @@ gap:16px
     text-align: center;
 }
 
-.menu {
-	background-color: #172D50; 
-	padding: 20px;}
-.menu ul {
-    display: flex;
-    gap: 24px;
-    list-style: none;
-    margin: 0;
-    padding: 0;}
-.menu a{
-	color: white;
-	text-decoration: none;}
+.gbox h2 {
+    color: #172D50;
+    margin-bottom: 6px;
+}
 
+.singer-meta {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
 
-    @media (max-width: 1200px) {
-        .grid {
-                grid-template-columns: repeat(2, 1fr);
-                }
-        
+.gbox img {
+    margin-top: 10px;
+}
 
+@media (max-width: 1200px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
     }
+}
 
 @media (max-width: 900px) {
-        .grid {
-                grid-template-columns: 1fr;
-        }
-
-        .fcontainer{
-            flex-direction: column;
-    
-        }
-        .fbox {
-             width: 100%;
-        }
-        img{ 
-             display:none
-        }
+    .grid {
+        grid-template-columns: 1fr;
     }
 
+    img {
+        display: none;
+    }
+}
