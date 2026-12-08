@@ -7,7 +7,7 @@ color: rgb(255, 0, 0);
 text-align: center;
 }
 
-buttons {
+#buttons {
    display:block;
    margin:auto;
    margin-bottom: 5px;
@@ -24,6 +24,7 @@ td , th {width: 12%;
     display:flex;
     justify-content: space-around;
     
+
 
 }
 .fbox{
